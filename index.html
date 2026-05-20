@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scan — Paper Archive & Search for iPhone</title>
+<meta name="description" content="Scan papers, OCR every page, find any document from iPhone Spotlight. On-device. No account. Family Archive on Pro+.">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --bg: #f6f4ee;
+  --paper: #ffffff;
+  --accent: #2f6b4e;
+  --muted: #6f6a60;
+  --rule: #ddd6c6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f5efe2; --bg: #11110d; --paper: #1c1b16; --accent: #95caa9; --muted: #a4998a; --rule: #3a382f; }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;line-height:1.55}
+.wrap{max-width:880px;margin:0 auto;padding:48px 24px 96px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:32px}
+.logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(140deg,var(--accent),#7da890);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px;letter-spacing:1px}
+.brand{font-weight:600;font-size:18px}
+h1{font-size:42px;line-height:1.1;letter-spacing:-0.5px;margin:0 0 12px}
+.sub{font-size:18px;color:var(--muted);margin:0 0 28px}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:14px 22px;border-radius:12px;font-weight:600}
+.cta:hover{filter:brightness(1.05)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:48px}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.section{margin-top:64px}
+.section h2{font-size:24px;margin-bottom:12px}
+.pill{display:inline-block;background:rgba(0,0,0,0.04);color:var(--muted);padding:4px 10px;border-radius:999px;font-size:12px;letter-spacing:0.5px;text-transform:uppercase}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+footer{border-top:1px solid var(--rule);margin-top:96px;padding-top:24px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">SC</div>
+    <div class="brand">Scan</div>
+  </header>
+
+  <span class="pill">For iPhone — iOS 17+</span>
+  <h1>Scan papers. Find any of them in five seconds.</h1>
+  <p class="sub">Scan keeps every contract, bill, ID, and letter on your iPhone, makes every word searchable, and lets you find a page from iPhone Spotlight. No account. No servers. Optional iCloud sync.</p>
+  <a class="cta" href="#features">See what Scan does</a>
+
+  <div class="grid" id="features" style="margin-top:64px">
+    <div class="card"><h3>VisionKit scanner</h3><p>Apple's first-party document camera does edge detection and perspective correction for you.</p></div>
+    <div class="card"><h3>On-device OCR</h3><p>Reads printed text in 13+ languages without sending anything off the device.</p></div>
+    <div class="card"><h3>Twelve smart categories</h3><p>Contracts, bills, IDs, tax, medical, insurance, real-estate, banking, letters, photos, education, other.</p></div>
+    <div class="card"><h3>Spotlight integration (Pro)</h3><p>Pull down your Home Screen, type a name from page four, jump straight into Scan.</p></div>
+    <div class="card"><h3>Encrypted PDF (Pro)</h3><p>AES password protection with a searchable OCR layer. Recipients open in Preview / Adobe / Files.</p></div>
+    <div class="card"><h3>Expiration reminders (Pro)</h3><p>Local notifications 30/60/90 days before a card or contract runs out. Widget on the Home Screen.</p></div>
+    <div class="card"><h3>Family Archive (Pro+)</h3><p>Tag papers to people. Build a timeline. Export a single .zip with originals, PDFs, and a CSV index.</p></div>
+    <div class="card"><h3>Optional Face ID</h3><p>Lock the app — or lock individual documents on Pro+.</p></div>
+  </div>
+
+  <section class="section">
+    <h2>Pricing</h2>
+    <p>Free tier: 30 documents, basic scanning, OCR, in-app search, twelve categories, PDF export.</p>
+    <p>Pro: <strong>$3.99/month</strong> or <strong>$29.99/year</strong> with a 7-day free trial. Unlimited scans, Spotlight, encrypted PDF, expiration reminders, iCloud sync.</p>
+    <p>Pro+: <strong>$7.99/month</strong> or <strong>$59.99/year</strong> with a 14-day free trial. Everything in Pro plus Family Archive, custom categories, advanced filters, per-document Face ID.</p>
+    <p style="color:var(--muted);font-size:13px;margin-top:14px">Subscriptions auto-renew unless cancelled at least 24 hours before the renewal date. Manage in Settings → Apple ID → Subscriptions.</p>
+  </section>
+
+  <section class="section">
+    <h2>What Scan doesn't do</h2>
+    <div class="row">
+      <span class="pill">No account</span>
+      <span class="pill">No tracking SDK</span>
+      <span class="pill">No paid backend</span>
+      <span class="pill">No countdown timers</span>
+      <span class="pill">No watermarks</span>
+    </div>
+    <p style="margin-top:14px">Scan does not run any server. There is no Scan account. Documents stay on your iPhone unless you turn on iCloud sync, which uses your own iCloud — we never see it.</p>
+  </section>
+
+  <footer>
+    <div>© 2026 Zhang Jiahao · com.atrium.scan</div>
+    <div>
+      <a href="privacy.html">Privacy</a> ·
+      <a href="eula.html">Terms</a> ·
+      <a href="support.html">Support</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
